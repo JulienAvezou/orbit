@@ -1,0 +1,13 @@
+.next
+node_modules
+.env*
+!.env.example
+.vercel
+coverage
+dist
+*.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

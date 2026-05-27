@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbfbfa;
+  --foreground: #111111;
+  --muted: #686868;
+  --line: #deded9;
+  --accent: #326b5f;
+  --accent-soft: #e7f0ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.orbit-dot {
+  animation: orbit-spin 18s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+.orbit-dot:nth-child(2) {
+  animation-duration: 23s;
+  animation-direction: reverse;
+}
+
+.orbit-dot:nth-child(3) {
+  animation-duration: 28s;
+}
+
+.orbit-dot:nth-child(4) {
+  animation-duration: 31s;
+  animation-direction: reverse;
+}
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .orbit-dot {
+    animation: none;
+  }
+}
